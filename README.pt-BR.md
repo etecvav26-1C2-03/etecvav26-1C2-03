@@ -19,7 +19,9 @@
 
 O **Anseris Den** é o grupo de desenvolvimento da turma 1C2 do técnico em Desenvolvimento de Sistemas da ETEC Vasco Antonio Venchiarutti, em Jundiaí. Aqui ficam o portfólio de estudo de cada matéria e os projetos que a gente constrói, tudo em inglês e português.
 
-Site: [etecvav26-1c2-03.github.io](https://etecvav26-1c2-03.github.io/)
+<p align="center">
+  <a href="https://etecvav26-1c2-03.github.io/"><img src="assets/site.pt-BR.svg" alt="Visitar o site: etecvav26-1c2-03.github.io" width="100%"></a>
+</p>
 
 ## Integrantes
 

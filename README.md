@@ -19,7 +19,9 @@
 
 **Anseris Den** is the development group of class 1C2 of the Systems Development technical course at ETEC Vasco Antonio Venchiarutti, in Jundiaí. Here we keep the study portfolio of every subject and the projects we build, all in English and Portuguese.
 
-Website: [etecvav26-1c2-03.github.io](https://etecvav26-1c2-03.github.io/)
+<p align="center">
+  <a href="https://etecvav26-1c2-03.github.io/"><img src="assets/site.svg" alt="Visit the website: etecvav26-1c2-03.github.io" width="100%"></a>
+</p>
 
 ## Members
 
