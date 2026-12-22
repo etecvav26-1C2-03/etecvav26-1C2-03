@@ -19,7 +19,7 @@ Somos um ramo da organização [Anseris Team](https://github.com/anseris-team).
 | Felipe Barbosa Santos | [@felipebsa](https://github.com/felipebsa) |
 | Eduardo Antonio de Oliveira Bargueiras | [@Eduardo-Bargueiras](https://github.com/Eduardo-Bargueiras) |
 | Gabriel Fernandes Barbarini | [@FeLaLost](https://github.com/FeLaLost) |
-| Richard Murilo Araujo Freires | [@richard426278](https://github.com/richard426278) |
+| Richard Murilo Araujo Freire | [@richard426278](https://github.com/richard426278) |
 
 Ex-integrantes, creditados nos repositórios em que trabalharam:
 
