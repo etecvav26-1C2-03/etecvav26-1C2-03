@@ -1,37 +1,24 @@
-<div align="center">
+<br>
 
-<img src="assets/banner.png" alt="Anseris Den" width="100%">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=C2410C&height=90&section=header&fontColor=EEEDE8&fontSize=34&fontAlignY=40&reversal=true" width="100%" alt="">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1200&color=8A8680&center=true&vCenter=true&width=720&height=40&lines=Study%20portfolios%20and%20projects;Class%201C2%20%C2%B7%20ETEC%20Vasco%20Antonio%20Venchiarutti%20%C2%B7%20Jundia%C3%AD;A%20branch%20of%20Anseris%20Team" alt="Study portfolios and projects">
-
-<img src="https://img.shields.io/badge/English-5A5650?style=for-the-badge&labelColor=161412" alt="English"> <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Portugu%C3%AAs-3D3A35?style=for-the-badge&labelColor=161412" alt="Português"></a>
-
-<img src="https://img.shields.io/badge/Systems%20Development-technical%20course-3D3A35?style=flat-square&labelColor=161412" alt="Systems Development">
-<img src="https://img.shields.io/badge/Class-1C2-3D3A35?style=flat-square&labelColor=161412" alt="Class">
-<img src="https://img.shields.io/badge/Since-2026-3D3A35?style=flat-square&labelColor=161412" alt="Since">
-<a href="https://github.com/anseris-team"><img src="https://img.shields.io/badge/Anseris%20Team-organization-3D3A35?style=flat-square&labelColor=161412" alt="Anseris Team"></a>
-
-</div>
-
-## About
-
-**Anseris Den** is the development group of class 1C2 of the Systems Development technical course at ETEC Vasco Antonio Venchiarutti, in Jundiaí. Here we keep the study portfolio of every subject and the projects we build, all in English and Portuguese.
-
-## Members
-
-<p align="center">
-  <a href="https://github.com/felipebsa"><img src="https://img.shields.io/badge/Felipe%20Barbosa-3D3A35?style=for-the-badge&logo=github&logoColor=white&labelColor=161412" alt="Felipe Barbosa"></a>
-  <a href="https://github.com/Eduardo-Bargueiras"><img src="https://img.shields.io/badge/Eduardo%20Bargueiras-3D3A35?style=for-the-badge&logo=github&logoColor=white&labelColor=161412" alt="Eduardo Bargueiras"></a>
-  <a href="https://github.com/FeLaLost"><img src="https://img.shields.io/badge/Gabriel%20Barbarini-3D3A35?style=for-the-badge&logo=github&logoColor=white&labelColor=161412" alt="Gabriel Barbarini"></a>
-  <a href="https://github.com/richard426278"><img src="https://img.shields.io/badge/Richard%20Freire-3D3A35?style=for-the-badge&logo=github&logoColor=white&labelColor=161412" alt="Richard Freire"></a>
-</p>
-
-<details>
-<summary>Full names and former members</summary>
+<img src="assets/logo.svg" alt="Anseris Den" width="560">
 
 <br>
+<br>
+
+<p align="left"><b>English</b> | <a href="README.pt-BR.md">Português</a></p>
+
+<br>
+<br>
+
+**Anseris Den** is the development group of class 1C2 of the Systems Development technical course at ETEC Vasco Antonio Venchiarutti, in Jundiaí. Here we keep the study portfolio of every subject and the projects we build, all in English and Portuguese. We are part of the [Anseris Team](https://github.com/anseris-team) organization.
+
+<br>
+
+---
+
+<br>
+
+### Members
 
 | Name | GitHub |
 |---|---|
@@ -40,7 +27,12 @@
 | Gabriel Fernandes Barbarini | [@FeLaLost](https://github.com/FeLaLost) |
 | Richard Murilo Araujo Freire | [@richard426278](https://github.com/richard426278) |
 
-Former members, credited in the repositories where they worked:
+<details>
+<summary>Former members</summary>
+
+<br>
+
+Credited in the repositories where they worked:
 
 | Name | GitHub |
 |---|---|
@@ -49,13 +41,23 @@ Former members, credited in the repositories where they worked:
 
 </details>
 
-## Stack
+<br>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,git,arduino&perline=7&theme=dark" alt="Technologies">
-</p>
+---
 
-## Projects
+<br>
+
+### Stack
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,git,arduino&perline=7&theme=dark" alt="Technologies">
+
+<br>
+
+---
+
+<br>
+
+### Projects
 
 | Project | What it is |
 |---|---|
@@ -64,11 +66,17 @@ Former members, credited in the repositories where they worked:
 | [`pythermo`](https://github.com/etecvav26-1C2-03/pythermo) | Termo word game for the terminal, with ranking, daily mode and admin mode. |
 | [`snack-bar`](https://github.com/etecvav26-1C2-03/snack-bar) | Snack bar management system for the command line: stock, orders and reports. |
 
-## Study portfolios
+<br>
+
+---
+
+<br>
+
+### Study portfolios
 
 One repository per subject. A number in the name (I, II) follows the official name of the subject.
 
-### 1st year · 2026
+**1st year · 2026**
 
 | Subject | Repository |
 |---|---|
@@ -78,10 +86,8 @@ One repository per subject. A number in the name (I, II) follows the official na
 | Embedded Systems and IoT | [`portfolio-se`](https://github.com/etecvav26-1C2-03/portfolio-se) |
 | JavaScript (extra study) | [`js-study`](https://github.com/etecvav26-1C2-03/js-study) |
 
-### 2nd year · 2027
-
 <details>
-<summary>6 portfolios, ready to receive the new subjects</summary>
+<summary><b>2nd year · 2027</b></summary>
 
 <br>
 
@@ -96,12 +102,12 @@ One repository per subject. A number in the name (I, II) follows the official na
 
 </details>
 
-## How to navigate
+<br>
+
+---
+
+<br>
+
+### How to navigate
 
 Every repository has a README in English and one in Portuguese. Portfolios are split by term (`term-1` to `term-4`), each with its own index. Projects explain what they are, how to run them and who made them.
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=C2410C&height=110&section=footer&fontColor=EEEDE8&fontSize=34&fontAlignY=40" width="100%" alt="">
-
-</div>
