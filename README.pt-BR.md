@@ -55,6 +55,14 @@ Ex-integrantes, creditados nos repositórios em que trabalharam:
   <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,git,arduino&perline=7&theme=dark" alt="Tecnologias">
 </p>
 
+## Projeto em destaque
+
+<a href="https://aurea-den.netlify.app/"><img src="https://raw.githubusercontent.com/etecvav26-1C2-03/aurea-den/main/docs/img/home.png" alt="Página inicial do Áurea Den" width="100%"></a>
+
+**Áurea Den** · Catálogo de filmes full stack, com contas de cliente e de administrador, filtro por vários gêneros e tema claro e escuro. FastAPI e PostgreSQL no back-end, HTML, CSS e JavaScript puros no front-end.
+
+[Site no ar](https://aurea-den.netlify.app/) · [Repositório](https://github.com/etecvav26-1C2-03/aurea-den)
+
 ## Projetos
 
 | Projeto | O que é |

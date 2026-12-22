@@ -55,6 +55,14 @@ Former members, credited in the repositories where they worked:
   <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,git,arduino&perline=7&theme=dark" alt="Technologies">
 </p>
 
+## Featured project
+
+<a href="https://aurea-den.netlify.app/"><img src="https://raw.githubusercontent.com/etecvav26-1C2-03/aurea-den/main/docs/img/home.png" alt="Áurea Den home page" width="100%"></a>
+
+**Áurea Den** · Full-stack movie catalog with client and admin accounts, multi-genre filters and a light and dark theme. FastAPI and PostgreSQL on the back end, plain HTML, CSS and JavaScript on the front end.
+
+[Live site](https://aurea-den.netlify.app/) · [Repository](https://github.com/etecvav26-1C2-03/aurea-den)
+
 ## Projects
 
 | Project | What it is |
