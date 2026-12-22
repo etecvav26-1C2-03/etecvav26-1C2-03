@@ -96,8 +96,6 @@ Um repositório por matéria. O número no nome (I, II) segue o nome oficial da 
 
 </details>
 
-Vai começar um portfólio novo? Use o modelo: [`portfolio-template`](https://github.com/etecvav26-1C2-03/portfolio-template).
-
 ## Como navegar
 
 Todo repositório tem um README em inglês e um em português. Os portfólios são divididos por bimestre (`term-1` a `term-4`), cada um com o seu índice. Os projetos explicam o que são, como rodar e quem fez.

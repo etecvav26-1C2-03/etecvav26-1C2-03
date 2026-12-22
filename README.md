@@ -96,8 +96,6 @@ One repository per subject. A number in the name (I, II) follows the official na
 
 </details>
 
-Starting a new portfolio? Use the template: [`portfolio-template`](https://github.com/etecvav26-1C2-03/portfolio-template).
-
 ## How to navigate
 
 Every repository has a README in English and one in Portuguese. Portfolios are split by term (`term-1` to `term-4`), each with its own index. Projects explain what they are, how to run them and who made them.
