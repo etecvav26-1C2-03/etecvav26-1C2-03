@@ -66,8 +66,6 @@ Ex-integrantes, creditados nos repositórios em que trabalharam:
 
 ## Portfólios de estudo
 
-Um repositório por matéria. O número no nome (I, II) segue o nome oficial da matéria.
-
 ### 1º ano · 2026
 
 | Matéria | Repositório |
@@ -81,7 +79,7 @@ Um repositório por matéria. O número no nome (I, II) segue o nome oficial da 
 ### 2º ano · 2027
 
 <details>
-<summary>6 portfólios, prontos pras matérias novas</summary>
+<summary>Em breve</summary>
 
 <br>
 

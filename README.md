@@ -66,8 +66,6 @@ Former members, credited in the repositories where they worked:
 
 ## Study portfolios
 
-One repository per subject. A number in the name (I, II) follows the official name of the subject.
-
 ### 1st year · 2026
 
 | Subject | Repository |
@@ -81,7 +79,7 @@ One repository per subject. A number in the name (I, II) follows the official na
 ### 2nd year · 2027
 
 <details>
-<summary>6 portfolios, ready to receive the new subjects</summary>
+<summary>Coming soon</summary>
 
 <br>
 
